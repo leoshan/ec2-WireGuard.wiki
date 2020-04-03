@@ -19,4 +19,5 @@ Welcome to the ec2-WireGuard wiki!
     echo
     read -p "请输入数字:" num
 
-### 显示客户端，生成二维码：qrencode -s8 -o /etc/wireguard/wg0_client.png < /etc/wireguard/client.conf
+### 显示客户端，生成二维码
+    qrencode -s8 -o /etc/wireguard/wg0_client.png < /etc/wireguard/client.conf
